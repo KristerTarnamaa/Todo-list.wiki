@@ -24,5 +24,5 @@ Alguses liigume src kausta ning seal olevas app.js failis kustutame terve <heade
 
 Peale seda tekitame Components kausta src kausta sisse, ning seal kaustas loome Todolist.js faili
 Sinna kirjutame me 
-![](https://drive.google.com/file/d/1UrsEhpJa8TVP61TEIr8eNvq0Tz9W8ldx/view?usp=sharing)
+![text](https://drive.google.com/file/d/1UrsEhpJa8TVP61TEIr8eNvq0Tz9W8ldx/view?usp=sharing)
 Liikudes tagasi app.js kus me kustutasime <header> osad, siis sinna kirjutame asemele hoopis
