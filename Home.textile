@@ -24,5 +24,33 @@ Alguses liigume src kausta ning seal olevas app.js failis kustutame terve <heade
 
 Peale seda tekitame Components kausta src kausta sisse, ning seal kaustas loome Todolist.js faili
 Sinna kirjutame me 
-![text](https://drive.google.com/file/d/1UrsEhpJa8TVP61TEIr8eNvq0Tz9W8ldx/view?usp=sharing)
+"import React, { Component } from 'react'
+
+class TodoList extends Component{
+  render(){
+    return (
+      <div className="todoListMain">
+        <div className="header">
+          <form onSubmit={this.props.addItem}>
+
+            <div className="input-group">
+            <input className="form-control" placeholder="Task"
+                   ref={this.props.inputElement}
+                   value={this.props.currentItem.text}
+                   onChange={this.props.handleInput}
+
+            />
+            </div>
+            <button className="btn btn-success" type="submit">Add task</button>
+          </form>
+
+        </div>
+      </div>
+
+    )
+  }
+
+}
+
+export default TodoList"
 Liikudes tagasi app.js kus me kustutasime <header> osad, siis sinna kirjutame asemele hoopis
